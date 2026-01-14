@@ -55,6 +55,12 @@ nav .menu{
     font-weight: 600;
     color: white;
 }
+.btn-grp{
+    display: flex;
+    gap: 10px;
+    /* justify-content: center; */
+    flex-wrap: wrap;
+}
 
 .btn:hover{
     background-color: black;
@@ -175,7 +181,7 @@ nav .menu a{
     margin: 0 auto;
     /* text-align: center; */
     /* background-color:#f3ece8f8; */
-    padding: 131px ;
+    /* padding: 131px ; */
     background-color: #f2c5a4;
 } 
 #skills .skills-container .about-skills{ 
@@ -319,4 +325,99 @@ footer{
     margin-bottom: 24px;
     font-size: 16px;
     line-height: 18px;
+}
+.hide{
+    display: none !important;
+}
+@media screen and (max-width:576px){
+   #skills{
+    padding-top:60px;
+} 
+#skills .skills-container,#message .footer-container  {
+    width: 97%;
+    background-color: #ffffff;
+   
+}
+.section-header h2 {
+    font-size: 30px;
+    /* font-weight: 800;
+    color: #181818;
+    margin-bottom: 30px; */
+}
+#skills .skills-container .about-skills,
+#about .about-container .about-info,#message .footer-container ,#resume .resume-container,nav,#banner
+ {
+    display: flex;
+    /* justify-content: space-between; */
+    gap: 24px;
+    flex-direction: column;
+
+}
+#skills .skills-container .about-skills .skills-info{
+    /* border: 1px solid red; */
+    max-width: 100%;
+    padding: 30px;
+    background-color: #eedfdf;
+    border-radius: 5px;
+    box-shadow: 0 6px 50px 0 #00000032;
+
+}
+#about {
+    padding-top: 60px;
+}
+#about .about-container {
+    width: 95%;
+    /* max-width: 1140px; */
+    margin: 0 auto;
+    text-align: center;
+    background-color: #f5dbc8c4;
+    padding: 20px;
+}
+.footer-container form input[type="text"] {
+    width: 400px;
+   
+}
+#resume .resume-container {
+    width: 95%;
+    /* max-width: 1140px; */
+    margin:60px auto 0;
+    display: flex;
+    gap: 24px;
+    /* justify-content: space-around; */
+}
+nav .menu{
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+#banner {
+    text-align: center;
+    margin: 20px;
+    
+}
+#banner .banner-content h2,.logo h2 {
+    font-size: 30px;
+    
+
+}
+#banner .banner-content h1 {
+    font-size: 40px;
+    
+}
+#banner .banner-image img {
+    max-width: 100%;
+    
+}
+.btn-grp{
+    justify-content: center;
+}
+header{
+    background-color: #FFF8F3;
+    background: url("../images\ copy/header_bg.png"), #f1d6beee;
+    background-repeat: no-repeat;
+    background-position:bottom right;
+   
+
+    padding-top: 50px;
+}
 }
